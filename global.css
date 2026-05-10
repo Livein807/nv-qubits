@@ -1,0 +1,203 @@
+@import url(https://fonts.googleapis.com/css2?family=Syne:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+
+
+
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-7: 1.75rem;
+  --spacing-8: 2rem;
+  --spacing-9: 2.25rem;
+  --spacing-10: 2.5rem;
+  --spacing-11: 2.75rem;
+  --spacing-12: 3rem;
+  --spacing-13: 3.25rem;
+  --spacing-14: 3.5rem;
+  --spacing-15: 3.75rem;
+  --spacing-16: 4rem;
+  --spacing-17: 4.25rem;
+  --spacing-18: 4.5rem;
+  --spacing-19: 4.75rem;
+  --spacing-20: 5rem;
+}
+
+:root {
+  /* Light Mode Design - Clean Laboratory */
+  
+  /* Backgrounds: Clean White */
+  --background: hsl(0 0% 98%); /* Light white/gray background */
+  --foreground: hsl(222 47% 4%); /* Dark crisp text */
+
+  /* Surfaces: Light floating panels */
+  --surface: hsl(0 0% 95%); /* Very light gray */
+  --surface-foreground: hsl(222 47% 10%);
+  
+  --sidebar: hsl(0 0% 95%);
+  --sidebar-foreground: hsl(222 47% 10%);
+  
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(222 47% 4%);
+  
+  --popup: hsl(0 0% 100%);
+  --popup-foreground: hsl(222 47% 4%);
+
+  /* Primary: Deep Cyan - The core action color */
+  --primary: hsl(195 100% 35%); /* Darker cyan for light mode contrast */
+  --primary-foreground: hsl(0 0% 100%); /* White text on bright button */
+
+  /* Secondary: Orbital Teal - Supporting actions */
+  --secondary: hsl(170 100% 30%);
+  --secondary-foreground: hsl(0 0% 100%);
+
+  /* Accent: Laser Purple - For highlighting quantum states */
+  --accent: hsl(260 100% 60%);
+  --accent-foreground: hsl(0 0% 100%);
+
+  /* Muted: Deactivated sensors */
+  --muted: hsl(210 20% 90%);
+  --muted-foreground: hsl(215 20% 40%);
+
+  /* Status Colors */
+  --success: hsl(150 100% 35%);
+  --success-foreground: hsl(0 0% 100%);
+  
+  --error: hsl(0 100% 60%);
+  --error-foreground: hsl(0 0% 100%);
+  
+  --warning: hsl(35 100% 50%);
+  --warning-foreground: hsl(222 47% 4%);
+  
+  --info: hsl(210 100% 50%);
+  --info-foreground: hsl(0 0% 100%);
+  --info-hover: hsl(210 100% 60%);
+  --info-active: hsl(210 100% 40%);
+
+  /* Borders: The defining feature */
+  --border: hsl(210 20% 85%); /* Light gray border */
+  --border-glow: hsl(195 100% 35% / 0.2); /* For active states */
+
+  /* Font Families */
+  /* Syne for headings: Wide, geometric, futuristic but human */
+  --font-family-heading: 'Syne', sans-serif;
+  /* Inter for body: Clean, legible, standard */
+  --font-family-base: 'Inter', sans-serif;
+  /* Space Mono for data: Technical, code-like, precision */
+  --font-family-monospace: 'Space Mono', monospace;
+  --font-family-cursive: 'Syne', sans-serif; /* Fallback to heading font */
+
+  /* Border Radius: Precision Engineering */
+  --radius-sm: 2px;
+  --radius: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  /* Shadows: Clean drops */
+  --shadow: 0 0 0 1px hsl(210 20% 85%);
+  --shadow-md: 0 4px 20px -2px hsl(0 0% 0% / 0.05), 0 0 0 1px hsl(210 20% 85%);
+  --shadow-lg: 0 10px 40px -5px hsl(0 0% 0% / 0.1), 0 0 0 1px hsl(195 100% 35% / 0.1);
+  --shadow-focus: 0 0 0 2px hsl(0 0% 100%), 0 0 0 4px hsl(195 100% 35%);
+
+  /* Animation */
+  --animation-duration-fast: 150ms;
+  --animation-duration-normal: 300ms;
+  --animation-duration-slow: 700ms;
+
+  /* Chart Colors: Spectral Data */
+  --chart-color-1: hsl(195 100% 35%); /* Cyan */
+  --chart-color-2: hsl(260 100% 60%); /* Purple */
+  --chart-color-3: hsl(170 100% 35%); /* Teal */
+  --chart-color-4: hsl(320 100% 50%); /* Magenta */
+  --chart-color-5: hsl(40 100% 45%);  /* Amber */
+
+  /* Special Effects */
+  --glass-background: hsl(0 0% 100% / 0.7);
+  --glass-border: hsl(222 47% 4% / 0.1);
+  --backdrop-blur: blur(12px);
+}
+
+.dark {
+  /* Backgrounds: The Void */
+  --background: hsl(222 47% 4%); /* Deepest space blue-black */
+  --foreground: hsl(210 40% 98%); /* Crisp white text */
+
+  /* Surfaces: Floating Panels */
+  --surface: hsl(222 47% 8%); /* Slightly lighter than background */
+  --surface-foreground: hsl(210 40% 90%);
+  
+  --sidebar: hsl(222 47% 6%);
+  --sidebar-foreground: hsl(210 40% 80%);
+  
+  --card: hsl(222 47% 9%);
+  --card-foreground: hsl(210 40% 95%);
+  
+  --popup: hsl(222 50% 10%);
+  --popup-foreground: hsl(210 40% 98%);
+
+  /* Primary: Cherenkov Blue - The core action color */
+  --primary: hsl(195 100% 50%); /* Electric Cyan */
+  --primary-foreground: hsl(222 47% 4%); /* Dark text on bright button */
+
+  /* Secondary: Orbital Teal - Supporting actions */
+  --secondary: hsl(170 100% 35%);
+  --secondary-foreground: hsl(210 40% 98%);
+
+  /* Accent: Laser Purple - For highlighting quantum states */
+  --accent: hsl(260 100% 65%);
+  --accent-foreground: hsl(210 40% 98%);
+
+  /* Muted: Deactivated sensors */
+  --muted: hsl(217 30% 18%);
+  --muted-foreground: hsl(215 20% 50%);
+
+  /* Status Colors */
+  --success: hsl(150 100% 40%);
+  --success-foreground: hsl(222 47% 4%);
+  
+  --error: hsl(0 100% 60%);
+  --error-foreground: hsl(210 40% 98%);
+  
+  --warning: hsl(45 100% 50%);
+  --warning-foreground: hsl(222 47% 4%);
+  
+  --info: hsl(210 100% 60%);
+  --info-foreground: hsl(210 40% 98%);
+  --info-hover: hsl(210 100% 70%);
+  --info-active: hsl(210 100% 50%);
+
+  /* Borders: The defining feature */
+  --border: hsl(217 30% 25%); /* Subtle structural lines */
+  --border-glow: hsl(195 100% 50% / 0.3); /* For active states */
+
+  /* Shadows: Glows instead of drops */
+  --shadow: 0 0 0 1px hsl(217 30% 25%);
+  --shadow-md: 0 4px 20px -2px hsl(0 0% 0% / 0.5), 0 0 0 1px hsl(217 30% 30%);
+  --shadow-lg: 0 10px 40px -5px hsl(0 0% 0% / 0.8), 0 0 0 1px hsl(195 100% 50% / 0.2);
+  --shadow-focus: 0 0 0 2px hsl(222 47% 4%), 0 0 0 4px hsl(195 100% 50%);
+
+  /* Chart Colors: Spectral Data */
+  --chart-color-1: hsl(195 100% 50%); /* Cyan */
+  --chart-color-2: hsl(260 100% 65%); /* Purple */
+  --chart-color-3: hsl(170 100% 45%); /* Teal */
+  --chart-color-4: hsl(320 100% 60%); /* Magenta */
+  --chart-color-5: hsl(45 100% 50%);  /* Amber */
+
+  /* Special Effects */
+  --glass-background: hsl(222 47% 8% / 0.7);
+  --glass-border: hsl(210 40% 98% / 0.1);
+}
